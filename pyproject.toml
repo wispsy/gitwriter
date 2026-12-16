@@ -2,11 +2,20 @@
 name = "gitwriter"
 version = "0.1.0"
 description = "Safe, metadata-only Git history rewriting"
+keywords = ["git", "commit-metadata", "history-rewriting"]
+classifiers = [
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Version Control :: Git",
+]
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
 [project.scripts]
 gitwriter = "gitwriter.cli:main"
+
+[project.urls]
+Repository = "https://github.com/wispsy/gitwriter"
+Issues = "https://github.com/wispsy/gitwriter/issues"
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
