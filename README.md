@@ -1,6 +1,25 @@
-# gitwriter
+<table>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/wispsy/gitwriter/main/docs/assets/gitwriter-avatar.png" width="75" alt="" /></td>
+    <td>
+      <h1>gitwriter</h1>
+    </td>
+  </tr>
+</table>
 
 `gitwriter` 0.1.0 safely rewrites Git commit metadata without touching trees or changing commit parent/merge structure. It invokes the installed `git` executable through `subprocess`.
+
+## Quickstart
+
+Install from the source checkout with Python 3.10 or newer, then take a
+read-only snapshot of a repository with at least one commit.
+
+```sh
+python -m pip install .
+gitwriter --repo /path/to/repository snapshot HEAD --output snapshot.json
+```
+
+## Plan a metadata rewrite
 
 ```python
 from gitwriter import GitWriter, ProposedEdit, RewritePlan
